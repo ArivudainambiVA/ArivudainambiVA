@@ -1,16 +1,16 @@
-## Hi there 👋
+# V. A. | AI & Data
 
-<!--
-**Arivudainambi03/Arivudainambi03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical projects across machine learning, MLOps, and AI-assisted applications, with Python as my main tool.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [FareLens](https://github.com/Arivudainambi03/Farelens) — Machine-learning taxi fare estimation using public NYC TLC data, MLRun, Nuclio, and Streamlit.
+- [MLOps Lab](https://github.com/Arivudainambi03/mlops-lab) — A local-first project for experiment tracking, model registry, and a clean UI.
+- [Document Assistant](https://github.com/Arivudainambi03/doc-assitance-project) — A LangGraph-powered terminal assistant for document questions, summaries, and calculations.
+- [EcoHome Energy Advisor](https://github.com/Arivudainambi03/ecohome_solution) — An energy-advice project using local RAG and SQLite-based history.
+
+## Focus areas
+
+`Python` · `Machine Learning` · `MLOps` · `LangGraph` · `RAG`
+
+See the repositories tab for more projects.
