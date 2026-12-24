@@ -14,3 +14,9 @@ I build practical projects across machine learning, MLOps, and AI-assisted appli
 `Python` · `Machine Learning` · `MLOps` · `LangGraph` · `RAG`
 
 See the repositories tab for more projects.
+
+## AI systems showcase
+
+- [TokenRelay](https://github.com/ArivudainambiVA/TokenRelay) — Local-first, OpenAI-compatible LLM gateway with routing, retries, caching, budgets, redaction and telemetry. Includes a mock provider for deterministic testing.
+- [CiteRAG](https://github.com/ArivudainambiVA/CiteRAG) — Permission-aware hybrid retrieval with reranking and citation checking. Retrieval evaluation uses a synthetic corpus; answer quality still needs evaluation.
+- [TrustLoop](https://github.com/ArivudainambiVA/TrustLoop) — Auditable LangGraph agent runtime with typed tools, budgets, approval gates and replay. Demonstrated with scripted models and simulated side effects.
